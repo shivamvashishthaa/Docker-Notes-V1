@@ -20,6 +20,7 @@ Each topic has its own directory containing a dedicated `README.md` with concept
 | # | Topic | Documentation |
 |---|---|---|
 | 01 | What is Software Deployment?| [README](./01-What-is-Software-Deployment?/README.md) |
+| 02 | VM vs Docker| [README](./02-VM-vs-Docker/README.md) |
 
 > Note: Ye initial documentation structure hai, playlist ke verified lesson-by-lesson sequence ka claim nahi hai. Actual playlist coverage ke according topics add, remove ya reorder kiye jayenge.
 
